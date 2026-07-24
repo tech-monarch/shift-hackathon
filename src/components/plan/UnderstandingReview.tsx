@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Check, Pencil, Plus, X } from 'lucide-react';
 import type { Understanding, ClarificationQuestion } from '../../lib/understanding';
-import { parseDailyMinutes } from '../../lib/generateRoadmap';
 import { PrimaryButton, GhostButton } from '../app/ui';
 
 type EditableKey = ClarificationQuestion['key'];

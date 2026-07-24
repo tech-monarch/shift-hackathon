@@ -504,8 +504,6 @@ function ComposeFlow({
   onReviewContinue: () => void;
   onTalkInstead: () => void;
 }) {
-  const step = phase === 'review' || phase === 'generating' ? (phase === 'generating' ? 3 : 2) : 1;
-
   if (phase === 'analyzing') return <AnalyzingTransition onDone={onAnalyzingDone} />;
 
   if (phase === 'generating') {
